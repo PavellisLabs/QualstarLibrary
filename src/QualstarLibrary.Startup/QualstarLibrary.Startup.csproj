@@ -11,7 +11,6 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Juice.Locks" Version="$(JuiceRefVersion)" />
-        <PackageReference Include="Juice.Extensions.Logging.File" Version="$(JuiceRefVersion)" />
+        <PackageReference Include="Juice.Extensions.Logging.File" Version="$(JuiceVersion)" />
     </ItemGroup>
 </Project>
