@@ -11,6 +11,7 @@
         <PackageReference Include="Microsoft.Extensions.Hosting.Systemd" Version="$(MicrosoftExtensionsVersion)" />
         <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="$(MicrosoftExtensionsVersion)" />
         <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="$(MicrosoftExtensionsVersion)" />
+        <PackageReference Label="vulnerability fix" Include="System.Text.Json" Version="$(MicrosoftExtensionsVersion)" />
         <PackageReference Include="Juice.Locks" Version="$(JuiceVersion)" />
     </ItemGroup>
 </Project>
